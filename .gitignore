@@ -1,0 +1,6 @@
+**/bin/
+**/obj/
+functions/local.settings.json
+*.user
+*.suo
+.venv/
